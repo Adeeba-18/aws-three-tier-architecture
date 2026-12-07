@@ -12,6 +12,9 @@ A three-tier AWS architecture designed and deployed with Terraform, built to pra
 - AWS (VPC, EC2, S3, IAM)
 - Terraform
 
+## Project site
+Project documentation from my Saint Louis University final project: https://sites.google.com/view/slu-finalproject-terraform/
+
 ## What I practiced
 - Designing subnet layouts and routing for tier isolation
 - Writing security group rules that allow only required traffic between tiers
